@@ -1,10 +1,6 @@
 name: "Release"
 
-on:
-  push:
-    tags:
-      - "*"
-
+on: workflow_dispatch
 env:
   SOLIDINVOICE_ENV: prod
   SOLIDINVOICE_DEBUG: 0
