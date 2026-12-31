@@ -1,10 +1,6 @@
 name: "Automatic Releases"
 
-on:
-  milestone:
-    types:
-      - "closed"
-
+on: workflow_dispatch
 jobs:
   release:
     name: "GIT tag, release & create merge-up PR"
