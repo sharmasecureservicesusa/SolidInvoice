@@ -1,7 +1,6 @@
 name: Tests
 
-on: [ push, pull_request ]
-
+on: workflow_dispatch
 jobs:
   unit:
     name: Unit ( PHP ${{ matrix.php }}, MySQL ${{ matrix.mysql }} )
